@@ -28,3 +28,7 @@ Die Loot-Daten werden nicht manuell eingepflegt. Dieser Prozess ist den Gildenr�
 
 * Import-Sektion: Nur f체r eingeloggte Gildenr채te ist oben auf der Seite ein Bereich sichtbar, in den ein JSON-String aus dem entsprechenden Addon eingef체gt werden kann.
 * Import-Button: Nach dem Klick auf "Loot importieren" liest das Tool die Daten aus, ordnet sie automatisch dem korrekten Raid-Datum zu und speichert sie in der Datenbank, wodurch sie f체r alle sichtbar werden.
+
+Wichtiger Hinweis: Damit Gargul die korrekten Daten f체r den Export erzeugt, muss der Loot im Roll-Fenster des Addons 체ber den **"Award"-Button** an den Gewinner vergeben werden. Nur so wird der Wurf als abgeschlossen registriert und in den JSON-String f체r den Export aufgenommen.
+
+Import-Button: Nach dem Klick auf "Loot importieren" liest das Tool die Daten aus, ordnet sie automatisch dem korrekten Raid-Datum zu und speichert sie in der Datenbank, wodurch sie f체r alle sichtbar werden.
