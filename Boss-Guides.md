@@ -1,8 +1,4 @@
-# 📖 Wiki: Das Raid-Sheet im Detail
-
-Dieses Dokument bietet einen tieferen Einblick in die technischen Zusammenhänge unseres Raid-Sheets. Es richtet sich an alle, die das Projekt verstehen, anpassen oder erweitern möchten.
-
----
+# 📖 Boss Guides
 
 ### I. Die Kernkomponenten: `index.html`
 
